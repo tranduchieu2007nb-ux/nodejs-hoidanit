@@ -19,5 +19,8 @@
   "bugs": {
     "url": "https://github.com/tranduchieu2007nb-ux/nodejs-hoidanit/issues"
   },
-  "homepage": "https://github.com/tranduchieu2007nb-ux/nodejs-hoidanit#readme"
+  "homepage": "https://github.com/tranduchieu2007nb-ux/nodejs-hoidanit#readme",
+  "dependencies": {
+    "express": "5.0.1"
+  }
 }
